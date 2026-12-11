@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/Nikhil-Subbara/Leet-Codeproblems/tree/master/0001-two-sum) |
 | [0004-median-of-two-sorted-arrays](https://github.com/Nikhil-Subbara/Leet-Codeproblems/tree/master/0004-median-of-two-sorted-arrays) |
+| [0014-longest-common-prefix](https://github.com/Nikhil-Subbara/Leet-Codeproblems/tree/master/0014-longest-common-prefix) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Nikhil-Subbara/Leet-Codeproblems/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0066-plus-one](https://github.com/Nikhil-Subbara/Leet-Codeproblems/tree/master/0066-plus-one) |
 | [0088-merge-sorted-array](https://github.com/Nikhil-Subbara/Leet-Codeproblems/tree/master/0088-merge-sorted-array) |
@@ -120,6 +121,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0014-longest-common-prefix](https://github.com/Nikhil-Subbara/Leet-Codeproblems/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/Nikhil-Subbara/Leet-Codeproblems/tree/master/0020-valid-parentheses) |
 | [0125-valid-palindrome](https://github.com/Nikhil-Subbara/Leet-Codeproblems/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/Nikhil-Subbara/Leet-Codeproblems/tree/master/0242-valid-anagram) |
@@ -331,4 +333,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Nikhil-Subbara/Leet-Codeproblems/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+## Trie
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/Nikhil-Subbara/Leet-Codeproblems/tree/master/0014-longest-common-prefix) |
 <!---LeetCode Topics End-->
