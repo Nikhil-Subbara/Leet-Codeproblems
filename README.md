@@ -183,6 +183,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/Nikhil-Subbara/Leet-Codeproblems/tree/master/0002-add-two-numbers) |
 | [0050-powx-n](https://github.com/Nikhil-Subbara/Leet-Codeproblems/tree/master/0050-powx-n) |
 | [0066-plus-one](https://github.com/Nikhil-Subbara/Leet-Codeproblems/tree/master/0066-plus-one) |
 | [0070-climbing-stairs](https://github.com/Nikhil-Subbara/Leet-Codeproblems/tree/master/0070-climbing-stairs) |
@@ -257,6 +258,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Recursion
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/Nikhil-Subbara/Leet-Codeproblems/tree/master/0002-add-two-numbers) |
 | [0050-powx-n](https://github.com/Nikhil-Subbara/Leet-Codeproblems/tree/master/0050-powx-n) |
 | [0203-remove-linked-list-elements](https://github.com/Nikhil-Subbara/Leet-Codeproblems/tree/master/0203-remove-linked-list-elements) |
 ## Number Theory
@@ -281,6 +283,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Linked List
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/Nikhil-Subbara/Leet-Codeproblems/tree/master/0002-add-two-numbers) |
 | [0203-remove-linked-list-elements](https://github.com/Nikhil-Subbara/Leet-Codeproblems/tree/master/0203-remove-linked-list-elements) |
 ## Interactive
 |  |
