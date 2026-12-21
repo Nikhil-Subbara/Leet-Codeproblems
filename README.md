@@ -176,6 +176,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/Nikhil-Subbara/Leet-Codeproblems/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/Nikhil-Subbara/Leet-Codeproblems/tree/master/0125-valid-palindrome) |
 | [0202-happy-number](https://github.com/Nikhil-Subbara/Leet-Codeproblems/tree/master/0202-happy-number) |
+| [0234-palindrome-linked-list](https://github.com/Nikhil-Subbara/Leet-Codeproblems/tree/master/0234-palindrome-linked-list) |
 | [0283-move-zeroes](https://github.com/Nikhil-Subbara/Leet-Codeproblems/tree/master/0283-move-zeroes) |
 | [0349-intersection-of-two-arrays](https://github.com/Nikhil-Subbara/Leet-Codeproblems/tree/master/0349-intersection-of-two-arrays) |
 | [0905-sort-array-by-parity](https://github.com/Nikhil-Subbara/Leet-Codeproblems/tree/master/0905-sort-array-by-parity) |
@@ -267,6 +268,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0002-add-two-numbers](https://github.com/Nikhil-Subbara/Leet-Codeproblems/tree/master/0002-add-two-numbers) |
 | [0050-powx-n](https://github.com/Nikhil-Subbara/Leet-Codeproblems/tree/master/0050-powx-n) |
 | [0203-remove-linked-list-elements](https://github.com/Nikhil-Subbara/Leet-Codeproblems/tree/master/0203-remove-linked-list-elements) |
+| [0234-palindrome-linked-list](https://github.com/Nikhil-Subbara/Leet-Codeproblems/tree/master/0234-palindrome-linked-list) |
 ## Number Theory
 |  |
 | ------- |
@@ -279,6 +281,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/Nikhil-Subbara/Leet-Codeproblems/tree/master/0020-valid-parentheses) |
+| [0234-palindrome-linked-list](https://github.com/Nikhil-Subbara/Leet-Codeproblems/tree/master/0234-palindrome-linked-list) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Nikhil-Subbara/Leet-Codeproblems/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [2390-removing-stars-from-a-string](https://github.com/Nikhil-Subbara/Leet-Codeproblems/tree/master/2390-removing-stars-from-a-string) |
 ## Bracket Sequences
@@ -291,6 +294,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0002-add-two-numbers](https://github.com/Nikhil-Subbara/Leet-Codeproblems/tree/master/0002-add-two-numbers) |
 | [0203-remove-linked-list-elements](https://github.com/Nikhil-Subbara/Leet-Codeproblems/tree/master/0203-remove-linked-list-elements) |
+| [0234-palindrome-linked-list](https://github.com/Nikhil-Subbara/Leet-Codeproblems/tree/master/0234-palindrome-linked-list) |
 ## Interactive
 |  |
 | ------- |
