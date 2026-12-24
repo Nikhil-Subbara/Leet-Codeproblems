@@ -127,6 +127,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/Nikhil-Subbara/Leet-Codeproblems/tree/master/0020-valid-parentheses) |
 | [0058-length-of-last-word](https://github.com/Nikhil-Subbara/Leet-Codeproblems/tree/master/0058-length-of-last-word) |
 | [0125-valid-palindrome](https://github.com/Nikhil-Subbara/Leet-Codeproblems/tree/master/0125-valid-palindrome) |
+| [0151-reverse-words-in-a-string](https://github.com/Nikhil-Subbara/Leet-Codeproblems/tree/master/0151-reverse-words-in-a-string) |
 | [0242-valid-anagram](https://github.com/Nikhil-Subbara/Leet-Codeproblems/tree/master/0242-valid-anagram) |
 | [0345-reverse-vowels-of-a-string](https://github.com/Nikhil-Subbara/Leet-Codeproblems/tree/master/0345-reverse-vowels-of-a-string) |
 | [0389-find-the-difference](https://github.com/Nikhil-Subbara/Leet-Codeproblems/tree/master/0389-find-the-difference) |
@@ -177,6 +178,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0019-remove-nth-node-from-end-of-list](https://github.com/Nikhil-Subbara/Leet-Codeproblems/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0088-merge-sorted-array](https://github.com/Nikhil-Subbara/Leet-Codeproblems/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/Nikhil-Subbara/Leet-Codeproblems/tree/master/0125-valid-palindrome) |
+| [0151-reverse-words-in-a-string](https://github.com/Nikhil-Subbara/Leet-Codeproblems/tree/master/0151-reverse-words-in-a-string) |
 | [0202-happy-number](https://github.com/Nikhil-Subbara/Leet-Codeproblems/tree/master/0202-happy-number) |
 | [0234-palindrome-linked-list](https://github.com/Nikhil-Subbara/Leet-Codeproblems/tree/master/0234-palindrome-linked-list) |
 | [0283-move-zeroes](https://github.com/Nikhil-Subbara/Leet-Codeproblems/tree/master/0283-move-zeroes) |
