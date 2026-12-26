@@ -211,6 +211,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/Nikhil-Subbara/Leet-Codeproblems/tree/master/1588-sum-of-all-odd-length-subarrays) |
 | [2180-count-integers-with-even-digit-sum](https://github.com/Nikhil-Subbara/Leet-Codeproblems/tree/master/2180-count-integers-with-even-digit-sum) |
 | [2485-find-the-pivot-integer](https://github.com/Nikhil-Subbara/Leet-Codeproblems/tree/master/2485-find-the-pivot-integer) |
+| [2544-alternating-digit-sum](https://github.com/Nikhil-Subbara/Leet-Codeproblems/tree/master/2544-alternating-digit-sum) |
 | [2894-divisible-and-non-divisible-sums-difference](https://github.com/Nikhil-Subbara/Leet-Codeproblems/tree/master/2894-divisible-and-non-divisible-sums-difference) |
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/Nikhil-Subbara/Leet-Codeproblems/tree/master/3289-the-two-sneaky-numbers-of-digitville) |
 | [3300-minimum-element-after-replacement-with-digit-sum](https://github.com/Nikhil-Subbara/Leet-Codeproblems/tree/master/3300-minimum-element-after-replacement-with-digit-sum) |
